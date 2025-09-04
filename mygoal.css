@@ -1,0 +1,174 @@
+/* ===== ฟอนต์และโทนสี ===== */
+body {
+  margin: 0;
+  font-family: "Kanit", sans-serif;
+  background: #f4f4f9;
+  color: #333;
+}
+
+/* ===== Header ===== */
+.header {
+  text-align: center;
+  padding: 3rem 1rem; /* Desktop ใช้ padding ใหญ่ขึ้น */
+  background: linear-gradient(135deg, #fd306e);
+  color: white;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.6rem; /* Desktop ขนาดใหญ่ */
+}
+
+.header p {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* ===== Timeline ===== */
+.timeline {
+  max-width: 1000px; /* Desktop กว้างขึ้น */
+  margin: 3rem auto 4rem auto;
+  padding: 2rem;
+  background: white;        
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+/* Timeline Item */
+.timeline-item {
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* เมื่อปรากฏ */
+.timeline-item.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Timeline Content */
+.timeline-content {
+  background: #faf8f8;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* หัวข้อ h2 */
+.timeline-content h2 {
+  margin-top: 0;
+  color: #e23a80; 
+  font-size: 1.6rem; /* Desktop */
+  transition: color 0.3s ease;
+}
+
+/* ===== ปุ่ม Home อยู่ด้านล่างตรงกลาง ===== */
+.timeline-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.timeline-buttons a {
+  padding: 14px 32px; /* Desktop ขนาดใหญ่ขึ้น */
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  color: rgb(228, 217, 217);
+  background: linear-gradient(135deg, #b14c7a, #cc304a);
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.timeline-buttons a:hover {
+  background: #290410;
+  transform: translateY(-3px);
+}
+
+/* ===== Responsive Design ===== */
+
+/* Tablet 768px */
+@media screen and (max-width: 768px) {
+  .header {
+    padding: 2rem 1rem;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .header p {
+    font-size: 1rem;
+  }
+
+  .timeline {
+    margin: 1.5rem;
+    padding: 1.2rem;
+  }
+
+  .timeline-content {
+    padding: 1rem;
+  }
+
+  .timeline-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .timeline-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .timeline-buttons a {
+    width: 80%;
+    max-width: 280px;
+    font-size: 18px;
+    padding: 12px 24px;
+  }
+}
+
+/* Mobile 440px */
+@media screen and (max-width: 440px) {
+  .header {
+    padding: 1.5rem 1rem;
+  }
+
+  .header h1 {
+    font-size: 1.6rem;
+  }
+
+  .header p {
+    font-size: 0.9rem;
+  }
+
+  .timeline {
+    margin: 1rem;
+    padding: 0.8rem;
+  }
+
+  .timeline-content {
+    padding: 0.8rem;
+  }
+
+  .timeline-content h2 {
+    font-size: 1.1rem;
+  }
+
+  .timeline-buttons a {
+    width: 90%;
+    max-width: 220px;
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}

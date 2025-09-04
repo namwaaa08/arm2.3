@@ -1,0 +1,213 @@
+/* ===============================
+   ฟอนต์และพื้นฐาน
+================================ */
+body {
+  margin: 0;
+  font-family: 'Fredoka', sans-serif;
+  background-color: #e287b7; /* ชมพู */
+}
+
+/* ===============================
+   Navbar
+================================ */
+.navbar {
+  background-color: #95486e; /* ม่วง */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+  font-size: 40px;
+  font-weight: bold;
+  flex-wrap: wrap;
+}
+
+.navbar a,
+.navbar .nav-left {
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.navbar a:hover,
+.navbar .nav-left:hover {
+  text-decoration: underline;
+  color: #ffd1ec;
+  transform: translateY(-3px);
+}
+
+/* ===============================
+   Content
+================================ */
+.content {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  padding: 25px;
+  gap: 200px; /* ระยะห่างระหว่างรูปกับข้อความ */
+  min-height: calc(100vh - 80px); /* ลบ navbar */
+}
+
+/* รูปภาพ */
+.photo img {
+  width: 350px;
+  border-radius: 20px; 
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.photo img:hover {
+  transform: scale(1.10); 
+  box-shadow: 0 15px 50px rgba(0,0,0,0.3), 0 0 20px rgba(255,255,255,0.3); 
+}
+
+/* ข้อมูลติดต่อ */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* รายการติดต่อ */
+.contact-item {
+  display: flex;
+  align-items: center;
+  font-size: 27px;
+  color: white;
+  cursor: pointer;
+}
+
+.contact-item img {
+  width: 50px;
+  height: 50px;
+  margin-right: 29px;
+}
+
+.contact-item:hover {
+  transform: translateY(-8px); 
+  color: #ffd1ec;
+  text-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+}
+
+.contact-item a {
+  color: white;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   Responsive Design
+================================ */
+
+/* Desktop 1440px */
+@media screen and (min-width: 1200px) {
+  .content {
+    gap: 300px;
+    padding: 60px 80px;
+  }
+
+  .photo img {
+    width: 450px;
+  }
+
+  .contact-item {
+    font-size: 30px;
+    gap: 35px;
+  }
+
+  .contact-item img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Tablet 768px */
+@media screen and (max-width: 1199px) and (min-width: 769px) {
+  .navbar {
+    padding: 25px 50px;
+    font-size: 32px;
+  }
+
+  .content {
+    flex-direction: column;
+    gap: 60px;
+    padding: 40px 30px;
+  }
+
+  .photo img {
+    width: 80%;
+    max-width: 320px;
+    margin-top: 40px;
+  }
+
+  .contact-item {
+    font-size: 24px;
+    gap: 25px;
+  }
+
+  .contact-item img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* Mobile 440px */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    font-size: 28px;
+  }
+
+  .content {
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+    min-height: auto;
+  }
+
+  .photo img {
+    width: 90%;
+    max-width: 250px;
+    margin-top: 40px; 
+  }
+
+  .contact-item {
+    font-size: 20px;
+    gap: 18px;
+  }
+
+  .contact-item img {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* Extra small Mobile <= 440px */
+@media screen and (max-width: 440px) {
+  .navbar {
+    font-size: 24px;
+    padding: 15px;
+  }
+
+  .photo img {
+    max-width: 200px;
+    margin-top: 35px;
+  }
+
+  .contact-item {
+    font-size: 18px;
+    gap: 12px;
+  }
+
+  .contact-item img {
+    width: 35px;
+    height: 35px;
+  }
+}
